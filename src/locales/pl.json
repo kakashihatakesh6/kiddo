@@ -1,0 +1,66 @@
+{
+  "languageSelection": {
+    "title": "Select a language*",
+    "subtitle": "You can always change this later in the settings.*",
+    "confirm": "Confirm*"
+  },
+  "welcome": {
+    "title": "Welcome!*",
+    "subtitle": "Stories songs and adventures await.*\nDo you have a Lovabies toy?*",
+    "yesCTA": "Yes, I have my toy!*",
+    "noCTA": "No, I dont have one yet!*"
+  },
+  "plushSelection": {
+    "title": "Select your Lovabies*",
+    "subtitle": "Pick the plush you want to get for your loved one*",
+    "next": "Next*",
+    "guffy": "Guffy*",
+    "zeezee": "ZeeZee*",
+    "zeezeeSub": "The Smart Storyteller*",
+    "guffySub": "Smart Interactive Bear*"
+  },
+  "comparison": {
+    "title": "Stories that hug back!*",
+    "subtitle": "Every story & song, now in a huggable, screen-free friend.*",
+    "appOnly": "App only*",
+    "appPlush": "App + Plush*",
+    "feature1": "Listen on phone*",
+    "feature2": "Basic stories & rhymes*",
+    "feature3": "Hug & listen anywhere*",
+    "feature4": "Offline playback*",
+    "feature5": "Physical buttons*",
+    "feature6": "Access to full library*",
+    "feature7": "Record your own voice*",
+    "feature8": "Sleep timer*",
+    "feature9": "Content updates*",
+    "bringBuddy": "Bring a buddy home!*",
+    "maybeLater": "Maybe later - keep exploring*"
+  },
+  "parentalGate": {
+    "title": "Parental Lock*",
+    "subtitle": "Solve the following equation to continue*",
+    "placeholder": "Type here...*",
+    "next": "Next*",
+    "errorMsg": "Incorrect answer. Please try again!*"
+  },
+  "landing": {
+    "title": "Dashboard*",
+    "welcomeBack": "Welcome Back!*",
+    "nowPlaying": "Now Playing*",
+    "readWithZeeZee": "Read stories with ZeeZee*",
+    "playWithGuffy": "Play and sing with Guffy*",
+    "generalWelcome": "Explore Lovabies stories & songs*",
+    "selectPlush": "Select a Lovabies Plush*",
+    "buyToy": "Bring a plush home to unlock all features!*",
+    "storiesTitle": "Available Stories & Songs*",
+    "story1": "The Moonlit Forest Adventure*",
+    "story1Desc": "Follow the glowing butterfly on an enchanting journey.*",
+    "story2": "Bear Hugs & Sunny Days*",
+    "story2Desc": "A cozy collection of warm rhymes and songs.*",
+    "story3": "ZeeZee's Starlight Lullaby*",
+    "story3Desc": "Gentle, relaxing melodies to help children drift off to sleep.*",
+    "changeLang": "Change Language*",
+    "settings": "Settings*",
+    "back": "Back*"
+  }
+}
